@@ -22,7 +22,7 @@ Source for the Plainstack Studio website at https://plainstack-studio.github.io/
 4. **Services & pricing**: Repo Security & Secret/PII Hygiene Audit and CI / GitHub Actions & Bug-Fix Sprints, each with standard rates (effective Jan 2, 2027) and holiday discount prices.
 5. **Sample audit**: link to the live sample report and the GitHub org.
 6. **Payment**: direct 0% platform fee USDC or ETH settlement, pay on delivery, with the gas-fee and ETH conversion notes.
-7. **Contact**: studio email (`plainstack.io@gmail.com`) and the GitHub org.
+7. **Contact**: studio email (`plainstack.io@gmail.com`), X (`@Plainstack_io`), and the GitHub org.
 8. **Footer**: copyright line and the four privacy and scope disclaimers (Privacy, Repository access, Point-in-time review, Authorization).
 
 ## Preview locally
