@@ -96,16 +96,6 @@ code {
 .top nav a { color: #e6eef6; text-decoration: none; font-size: 14px; }
 .top nav a:hover { color: #fff; text-decoration: underline; }
 
-/* ---------- Holiday discount bar ---------- */
-.holiday-bar {
-  background: #fff8eb;
-  border-bottom: 1px solid #f0d7a8;
-  color: #5c4314;
-  font-size: 14.5px;
-}
-.holiday-bar p { margin: 0; padding: 10px 0; text-align: center; }
-.holiday-bar strong { color: #7a4a06; }
-
 /* ---------- Shared section styles ---------- */
 section { scroll-margin-top: 80px; }
 .section { padding: 56px 0 8px; }
@@ -238,19 +228,6 @@ h3 { margin: 0 0 8px; font-size: 19px; letter-spacing: -0.01em; }
 #about .trust { margin-top: 22px; }
 
 /* ---------- Services ---------- */
-.discount {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px 14px;
-  background: #fff8eb;
-  border: 1px solid #f0d7a8;
-  border-radius: 12px;
-  padding: 12px 16px;
-  margin: 0 0 22px;
-  color: #5c4314;
-}
-.discount strong { color: #5c4314; }
 .pill {
   display: inline-block;
   border-radius: 999px;
@@ -306,8 +283,7 @@ h3 { margin: 0 0 8px; font-size: 19px; letter-spacing: -0.01em; }
   text-transform: none;
   white-space: nowrap;
 }
-.tiers .price { white-space: nowrap; color: #475467; }
-.tiers .price.holiday { font-weight: 750; color: var(--ink); }
+.tiers .price { white-space: nowrap; font-weight: 750; color: var(--ink); }
 .tiers th, .tiers td {
   text-align: left;
   vertical-align: top;
@@ -521,7 +497,6 @@ h3 { margin: 0 0 8px; font-size: 19px; letter-spacing: -0.01em; }
   .topbar { flex-direction: column; align-items: flex-start; padding: 12px 0; }
   .lede { font-size: 16px; }
   .card, .pay { padding: 20px; }
-  .holiday-bar p { text-align: left; }
 
   /* Pricing tables become stacked tier blocks */
   .tiers, .tiers tbody, .tiers tr, .tiers td, .tiers tbody th { display: block; }

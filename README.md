@@ -16,14 +16,13 @@ Source for the Plainstack Studio website at https://plainstack-studio.github.io/
 
 ## Sections
 
-1. **Holiday discount bar**: 25% off standard rates for engagements with written scope confirmed by January 1, 2027, 11:59 PM ET.
-2. **Hero**: headline, subhead, and the "View Sample Audit" and "Book a Scope" buttons.
-3. **Who we are**: studio positioning and three summary points.
-4. **Services & pricing**: Repo Security & Secret/PII Hygiene Audit and CI / GitHub Actions & Bug-Fix Sprints, each with standard rates (effective Jan 2, 2027) and holiday discount prices.
-5. **Sample audit**: link to the live sample report and the GitHub org.
-6. **Payment**: direct 0% platform fee USDC or ETH settlement, pay on delivery, with the gas-fee and ETH conversion notes.
-7. **Contact**: studio email (`plainstack.io@gmail.com`), X (`@Plainstack_io`), and the GitHub org.
-8. **Footer**: copyright line and the four privacy and scope disclaimers (Privacy, Repository access, Point-in-time review, Authorization).
+1. **Hero**: headline, subhead, and the "View Sample Audit" and "Book a Scope" buttons.
+2. **Who we are**: studio positioning and three summary points.
+3. **Services & pricing**: Repo Security & Secret/PII Hygiene Audit ($56 / $94 USDC) and CI / GitHub Actions & Bug-Fix Sprints ($46 / $112 USDC).
+4. **Sample audit**: link to the live sample report and the GitHub org.
+5. **Payment**: direct 0% platform fee USDC or ETH settlement with proof-first gated release, deliverable ownership, gas-fee, and 48-hour ETH spot-rate window notes.
+6. **Contact**: studio email (`plainstack.io@gmail.com`), X (`@Plainstack_io`), and the GitHub org.
+7. **Footer**: copyright line and the four privacy and scope disclaimers (Privacy, Repository access, Point-in-time review, Authorization).
 
 ## Preview locally
 
