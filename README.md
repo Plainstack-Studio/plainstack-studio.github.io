@@ -10,7 +10,7 @@ Source for the Plainstack Studio website at https://plainstack-studio.github.io/
 | --- | --- |
 | `index.html` | The one-page site |
 | `styles.css` | Styling, including responsive and print rules |
-| `assets/plainstack-logo.png` | Studio logo, also used as the favicon |
+| `assets/logo.png` | Studio logo, also used as the favicon |
 | `.nojekyll` | Lets GitHub Pages serve the folder without Jekyll processing |
 | `README.md` | This overview |
 

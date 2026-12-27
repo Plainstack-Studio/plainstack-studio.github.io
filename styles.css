@@ -85,10 +85,10 @@ code {
   border-radius: 9px;
   display: grid;
   place-items: center;
-  background: #0f6e6b url("assets/plainstack-logo.png") center / cover no-repeat;
-  color: white;
+  background: #1b2838 url("assets/logo.png") center / 136% no-repeat;
+  color: transparent;
   font-weight: 700;
-  font-size: 13px;
+  font-size: 0;
   overflow: hidden;
   flex: none;
 }
